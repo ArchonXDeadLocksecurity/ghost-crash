@@ -1,0 +1,16 @@
+{
+  "name": "ghost-crash",
+  "version": "1.0.0",
+  "description": "Oversized deep-link crash test tool for WhatsApp Android (STA-005d vector)",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
